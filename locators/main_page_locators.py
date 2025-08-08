@@ -57,3 +57,5 @@ class MainPageLocators:
         By.XPATH,
         "//p[contains(@class, 'text_type_main-small') and contains(text(), 'готовится')]"
     )
+
+    OVERLAY = (By.CLASS_NAME, "Modal_modal_overlay__x2ZCr")
